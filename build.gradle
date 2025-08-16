@@ -1,0 +1,22 @@
+// Top-level build file where you can add configuration options common to all sub-projects/modules.
+plugins {
+    alias(libs.plugins.android.application) apply false
+}
+allprojects {
+    buildscript {
+        repositories.clear()
+        repositories {
+            maven { url "https://www.jitpack.io" }
+            google()
+            mavenCentral()
+            gradlePluginPortal()
+        }
+    }
+    project.repositories.clear()
+    project.repositories {
+        maven { url "https://www.jitpack.io" }
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}

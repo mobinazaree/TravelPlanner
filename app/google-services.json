@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "386976782841",
+    "project_id": "travelplanner-bfd85",
+    "storage_bucket": "travelplanner-bfd85.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:386976782841:android:71e5a3a2f1d927b2228528",
+        "android_client_info": {
+          "package_name": "ir.shariaty.travelplanner"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "386976782841-ei7bcadsn5bb6p91mgos6odi5ujcfanf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBL7gMg-e-Cm-RyaAfRmgutMkcg-XUT_qs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "386976782841-ei7bcadsn5bb6p91mgos6odi5ujcfanf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
